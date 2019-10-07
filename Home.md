@@ -10,15 +10,27 @@ The code is organized in the following folder structure...
 Blabla bla.
 * **calculations:**
 Ble ble.
-* **cmdline:** whatever.
-* **common:** quiqui.
-* **engine:** whatsappp?
-* **manage:** yeahhh
-* **orm:** cose.
-* **parsers:** wiwiw.
-* **plugins:** bla
-* **restapi:** The thing.
-* **schedulers:** mega super wow.
-* **sphinxext:** something of the sort.
-* **tools:** waichu.
-* **transport:** for fufu.
+* **cmdline:**
+whatever.
+* **common:**
+quiqui.
+* **engine:**
+whatsappp?
+* **manage:**
+yeahhh
+* **orm:**
+cose.
+* **parsers:**
+wiwiw.
+* **plugins:**
+bla
+* **restapi:**
+The thing.
+* **schedulers:**
+mega super wow.
+* **sphinxext:**
+something of the sort.
+* **tools:**
+waichu.
+* **transport:**
+for fufu.
