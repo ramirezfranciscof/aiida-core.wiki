@@ -6,17 +6,19 @@ Other individual pages will be added for each feature I work with and contain in
 
 The code is organized in the following folder structure...
 
-* **backends:** Blabla bla.
-* **calculations:** Ble ble.
-* cmdline: whatever.
-* common: quiqui.
-* engine: whatsappp?
-* manage: yeahhh
-* orm: cose.
-* parsers: wiwiw.
-* plugins: bla
-* restapi: The thing.
-* schedulers: mega super wow.
-* sphinxext: something of the sort.
-* tools: waichu.
+* **backends:**
+Blabla bla.
+* **calculations:**
+Ble ble.
+* **cmdline:** whatever.
+* **common:** quiqui.
+* **engine:** whatsappp?
+* **manage:** yeahhh
+* **orm:** cose.
+* **parsers:** wiwiw.
+* **plugins:** bla
+* **restapi:** The thing.
+* **schedulers:** mega super wow.
+* **sphinxext:** something of the sort.
+* **tools:** waichu.
 * **transport:** for fufu.
