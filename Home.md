@@ -4,8 +4,8 @@ These wiki will hold my own personal notations regarding the code. Until otherwi
 
 The code is organized in the following folder structure...
 
-* backends: Blabla bla.
-* calculations: Ble ble.
+* **backends:** Blabla bla.
+* **calculations:** Ble ble.
 * cmdline: whatever.
 * common: quiqui.
 * engine: whatsappp?
