@@ -1,4 +1,6 @@
-These wiki will hold my own personal notations regarding the code. Until otherwise needed, I will keep them in one page and only re-organize whenever it starts to get too saturated.
+These wiki will hold my own personal notations regarding the code.
+This home page contains general information about the code.
+Other individual pages will be added for each feature I work with and contain information specific to it.
 
 ## Code Organization
 
@@ -18,7 +20,3 @@ The code is organized in the following folder structure...
 * sphinxext: something of the sort.
 * tools: waichu.
 * **transport:** for fufu.
-
-## Graph Traversal (Delete/Export)
-
-This section explains how the traversal works within the code.
