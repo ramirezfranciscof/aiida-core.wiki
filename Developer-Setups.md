@@ -61,22 +61,15 @@ echo 'eval "$(_VERDI_COMPLETE=source verdi)"' >> ~/.virtualenvs/aiida_python2/bi
 
 ## Setups for squlachemy/django
 
-First make sure you have an psql role/user (you can use the same for all your databases).
+First make sure you have an psql role/user (you can use the same for all your databases). Then you need to create databases for both django and sqlalchemy. These *need* to start with `test_xxx`. We show commands for the django database, these should be repeated for the sqlachemy one (the last command tests the database).
 
 ```
 sudo su - postgres
-createuser --interactive --pwprompt
-> Enter name of role to add: aiida_dbuser
-> Enter password for new role: **********
-> Enter it again: **********
-> Shall the new role be a superuser? (y/n) n
-> Shall the new role be allowed to create databases? (y/n) n
-> Shall the new role be allowed to create more new roles? (y/n) n
-```
-
-Then you need to create databases for both django and sqlalchemy:
-
-
-```
 psql
+postgres=# CREATE USER aiida_sqluser WITH PASSWORD '<password>';
+postgres=# CREATE DATABASE test_django OWNER aiida_sqluser ENCODING 'UTF8' LC_COLLATE='en_US.UTF-8' LC_CTYPE='en_US.UTF-8' TEMPLATE=template0;
+postgres=# GRANT ALL PRIVILEGES ON DATABASE test_django to aiida_sqluser;
+postgres=# \q
+psql -h localhost -d aiidadb -U aiida -W
 ```
+
