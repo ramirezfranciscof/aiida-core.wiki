@@ -45,5 +45,18 @@ git rebase develop
 
 ## Setups for Python2/3
 
+You should create two separate environments for testing each version of python.
+Then, for each one you should install aiida (with all desired packages) and then exit and setup the tab autocompletion.
+
+```
+virtualenv --python python3 ~/.virtualenvs/aiida_python3
+virtualenv --python python2 ~/.virtualenvs/aiida_python2
+workon aiida_python2
+cd ~/aiida
+pip install -e .[dev_precommit,testing,docs]
+deactivate
+echo '' >> ~/.virtualenvs/aiida_python2/bin/activate
+echo 'eval "$(_VERDI_COMPLETE=source verdi)"' >> ~/.virtualenvs/aiida_python2/bin/activate
+```
 
 ## Setups for squlachemy/django
