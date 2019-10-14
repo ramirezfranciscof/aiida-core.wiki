@@ -70,7 +70,7 @@ postgres=# CREATE USER aiida_dbuser WITH PASSWORD '<password>';
 postgres=# CREATE DATABASE test_django OWNER aiida_sqluser ENCODING 'UTF8' LC_COLLATE='en_US.UTF-8' LC_CTYPE='en_US.UTF-8' TEMPLATE=template0;
 postgres=# GRANT ALL PRIVILEGES ON DATABASE test_django to aiida_sqluser;
 postgres=# \q
-postgres@pcbox:~$ psql -h localhost -d aiidadb -U aiida -W
+postgres@pcbox:~$ psql -h localhost -d test_django -U aiida_sqluser -W
 ```
 
 Then you need to setup the respective `profiles` for aiida, which will also need to start with `test_xxx`. You can do this with any of the python environments, and as long as you didn't isolate them changing the `AIIDA_PATH` in the activation script, it will work for both.
