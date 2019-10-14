@@ -16,31 +16,31 @@ After you have cloned your fork of the aiida-core repository, it is a good idea 
 Here we include also commands to check your remotes (2), change their names (3) or adresses (4), and delete them (5) and remove branches associated with deleted remotes (6), all of these using upstream as an example.
 
 ```
-   git remote add upstream https://USERNAME@github.com/aiidateam/aiida-core.git
-   git remote -vv
-   git remote rename vps7r34m upstream
-   git remote set-url upstream https://USERNAME@github.com/aiidateam/aiida-core.git
-   git remote remove upstream
-   git remote prune
+git remote add upstream https://USERNAME@github.com/aiidateam/aiida-core.git
+git remote -vv
+git remote rename vps7r34m upstream
+git remote set-url upstream https://USERNAME@github.com/aiidateam/aiida-core.git
+git remote remove upstream
+git remote prune
 ```
 
 All branches for developing new features should be started from the current develop branch.
 The following set of commands will make sure you start from this branch (1) when you make a new `feature` branch (2).
 
 ```
-   git checkout develop
-   git checkout -b feature
+git checkout develop
+git checkout -b feature
 ```
 
 If changes are made to develop, you should either merge this changes back in your feature branch or rebase your branch to the new develop (use the first if this is something many people are working on or the second if you are the only one working in this branch).
 
 ```
-   git checkout develop
-   git pull --ff-only upstream develop
-   git push origin develop
-   git checkout feature
-   git merge develop
-   git rebase develop
+git checkout develop
+git pull --ff-only upstream develop
+git push origin develop
+git checkout feature
+git merge develop
+git rebase develop
 ```
 
 ## Setups for Python2/3
