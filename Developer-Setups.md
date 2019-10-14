@@ -64,12 +64,12 @@ echo 'eval "$(_VERDI_COMPLETE=source verdi)"' >> ~/.virtualenvs/aiida_python2/bi
 First make sure you have an psql role/user (you can use the same for all your databases). Then you need to create databases for both django and sqlalchemy. These *need* to start with `test_xxx`. We show commands for the django database, these should be repeated for the sqlachemy one (the last command tests the database).
 
 ```
-sudo su - postgres
-psql
+username@pcbox:~$ sudo su - postgres
+postgres@pcbox:~$ psql
 postgres=# CREATE USER aiida_sqluser WITH PASSWORD '<password>';
 postgres=# CREATE DATABASE test_django OWNER aiida_sqluser ENCODING 'UTF8' LC_COLLATE='en_US.UTF-8' LC_CTYPE='en_US.UTF-8' TEMPLATE=template0;
 postgres=# GRANT ALL PRIVILEGES ON DATABASE test_django to aiida_sqluser;
 postgres=# \q
-psql -h localhost -d aiidadb -U aiida -W
+postgres@pcbox:~$ psql -h localhost -d aiidadb -U aiida -W
 ```
 
