@@ -1,4 +1,4 @@
-For this section it is assumed that you have already installed (`pip install`) virtualenv and virtualenvwrapper.
+For this section it is assumed that you have already installed (`pip install`) virtualenv and virtualenvwrapper, as well as psql.
 Once you have gone through the procedures described below, then you can run the following set of commands in order to perform al tests before commiting your final work (to push for review in a `pull request`, for example).
 
 ```
@@ -51,7 +51,7 @@ Then, for each one you should install aiida (with all desired packages) and then
 ```
 virtualenv --python python3 ~/.virtualenvs/aiida_python3
 virtualenv --python python2 ~/.virtualenvs/aiida_python2
-workon aiida_python2
+workon aiida_python3
 cd ~/aiida
 pip install -e .[dev_precommit,testing,docs]
 deactivate
@@ -60,3 +60,23 @@ echo 'eval "$(_VERDI_COMPLETE=source verdi)"' >> ~/.virtualenvs/aiida_python2/bi
 ```
 
 ## Setups for squlachemy/django
+
+First make sure you have an psql role/user (you can use the same for all your databases).
+
+```
+sudo su - postgres
+createuser --interactive --pwprompt
+> Enter name of role to add: aiida_dbuser
+> Enter password for new role: **********
+> Enter it again: **********
+> Shall the new role be a superuser? (y/n) n
+> Shall the new role be allowed to create databases? (y/n) n
+> Shall the new role be allowed to create more new roles? (y/n) n
+```
+
+Then you need to create databases for both django and sqlalchemy:
+
+
+```
+psql
+```
