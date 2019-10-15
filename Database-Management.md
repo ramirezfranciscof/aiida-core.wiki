@@ -1,6 +1,6 @@
-This section contains the commands and tools that are relevant for the handling of databases using postgres and psql.
+This section contains the commands and tools that are relevant for the handling of databases.
 
-### Create new postgres user
+### Postgres: creating user and blank databases
 
 The following set of commands will log as postgres user and run psql, then create a user, create a database, and assign all privileges of the database to the user.
 If you already have a user, you don't need to create a new one.
