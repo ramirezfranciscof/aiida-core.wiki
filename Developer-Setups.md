@@ -10,6 +10,8 @@ verdi -p test_sqla devel test [selection:db.orm.etc]
 
 Repeat the same for `aiida_python3` environment and if everything works then you are ready!
 
+*NOTE:* documentation depends on the current profile and can only compile using a django database.
+
 ## Setups for Git
 
 After you have cloned your fork of the aiida-core repository, it is a good idea to set an `upstream` remote pointing to the main distribution (1).
