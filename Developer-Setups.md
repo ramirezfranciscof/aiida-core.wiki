@@ -69,10 +69,10 @@ First make sure you have an psql role/user (you can use the same for all your da
 username@pcbox:~$ sudo su - postgres
 postgres@pcbox:~$ psql
 postgres=# CREATE USER aiida_dbuser WITH PASSWORD '<password>';
-postgres=# CREATE DATABASE test_django OWNER aiida_dbuser ENCODING 'UTF8' LC_COLLATE='en_US.UTF-8' LC_CTYPE='en_US.UTF-8' TEMPLATE=template0;
-postgres=# GRANT ALL PRIVILEGES ON DATABASE test_django to aiida_dbuser;
+postgres=# CREATE DATABASE test_dbdjango OWNER aiida_dbuser ENCODING 'UTF8' LC_COLLATE='en_US.UTF-8' LC_CTYPE='en_US.UTF-8' TEMPLATE=template0;
+postgres=# GRANT ALL PRIVILEGES ON DATABASE test_dbdjango to aiida_dbuser;
 postgres=# \q
-postgres@pcbox:~$ psql -h localhost -d test_django -U aiida_dbuser -W
+postgres@pcbox:~$ psql -h localhost -d test_dbdjango -U aiida_dbuser -W
 ```
 
 Then you need to setup the respective `profiles` for aiida, which will also need to start with `test_xxx`. You can do this with any of the python environments, and as long as you didn't isolate them changing the `AIIDA_PATH` in the activation script, it will work for both.
@@ -91,7 +91,7 @@ verdi setup
 > Database backend (django, sqlalchemy) [django]: django
 > Database hostname [localhost]: 
 > Database port [5432]: 
-> Database name: test_django
+> Database name: test_dbdjango
 > Database username: aiida_dbuser
 > Database password: **********
 > Repository directory [/home/username/.aiida/repository/test_django]: 
