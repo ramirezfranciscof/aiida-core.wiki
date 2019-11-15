@@ -1,4 +1,6 @@
+
+## Configuration file contains invalid JSON
 ```
-ModuleNotFoundError: No module named 'upf_to_json'
+Critical: configuration file /home/framirez/.aiida/config.json contains invalid JSON
 ```
-If this happens it might be
+**Problem and Solution:**
