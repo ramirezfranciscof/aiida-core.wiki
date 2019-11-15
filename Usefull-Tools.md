@@ -1,4 +1,4 @@
-# Pip config & tools
+## Pip config & tools
 
 ````
 $ pip list
