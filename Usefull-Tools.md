@@ -1,7 +1,7 @@
 # Pip config & tools
 
 ````
-$ pip list
+**$ pip list**
 Package                      Version      Location                 
 ---------------------------- ------------ -------------------------
 aiida-core                   1.0.0        /home/framirez/aiida-fork
