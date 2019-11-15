@@ -3,4 +3,4 @@
 ```
 Critical: configuration file /home/framirez/.aiida/config.json contains invalid JSON
 ```
-**Problem and Solution:**
+**Problem and Solution:** There was a problem with the config.json, no idea how it got there, but to look for it we opened an ipython terminal (`$ ipython`), imported the json module (`In [1]: import json`) and tried opening the file (first `In [2]: handle = open('/home/framirez/.aiida/config.json', 'r')`, then `In [3]: json.load(handle)`). It mentioned the location of the error.
