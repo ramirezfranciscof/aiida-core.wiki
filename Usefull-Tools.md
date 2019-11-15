@@ -1,5 +1,7 @@
 ## Pip config & tools
 
+(1) For getting information on which versions of software are being used (local, from PyPI, etc.)
+
 ````
 $ pip list
 Package                      Version      Location                 
