@@ -96,3 +96,9 @@ verdi setup
 > Database password: **********
 > Repository directory [/home/username/.aiida/repository/test_django]: 
 ```
+
+To quickly load a database information into a newly created profile, you can run:
+
+```
+verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2019_05_perovskites_v0.3.aiida
+```
