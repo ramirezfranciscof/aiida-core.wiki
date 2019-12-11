@@ -56,6 +56,7 @@ virtualenv --python python2 ~/.virtualenvs/aiida_python2
 workon aiida_python3
 cd ~/aiida
 pip install -e .[dev_precommit,testing,docs]
+pre-commit install
 deactivate
 echo '' >> ~/.virtualenvs/aiida_python2/bin/activate
 echo 'eval "$(_VERDI_COMPLETE=source verdi)"' >> ~/.virtualenvs/aiida_python2/bin/activate
