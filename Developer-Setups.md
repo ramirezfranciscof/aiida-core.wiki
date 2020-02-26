@@ -45,7 +45,7 @@ git merge develop
 git rebase develop
 ```
 
-## Setups for Python2/3
+## Virtualenv Setups
 
 You should create two separate environments for testing each version of python.
 Then, for each one you should install aiida (with all desired packages) and then exit and setup the tab autocompletion.
@@ -61,6 +61,8 @@ deactivate
 echo '' >> ~/.virtualenvs/aiida_python2/bin/activate
 echo 'eval "$(_VERDI_COMPLETE=source verdi)"' >> ~/.virtualenvs/aiida_python2/bin/activate
 ```
+
+If you need to delete an old environment, just delete the folder running `rm -rf .virtualenvs/env_name/`
 
 ## Setups for squlachemy/django
 
