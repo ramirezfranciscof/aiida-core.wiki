@@ -62,7 +62,9 @@ echo '' >> ~/.virtualenvs/aiida_python2/bin/activate
 echo 'eval "$(_VERDI_COMPLETE=source verdi)"' >> ~/.virtualenvs/aiida_python2/bin/activate
 ```
 
-If you need to delete an old environment, just delete the folder running `rm -rf .virtualenvs/env_name/`
+If you need to delete an old environment, just delete the folder running:
+
+`rm -rf .virtualenvs/env_name/`
 
 ## Setups for squlachemy/django
 
