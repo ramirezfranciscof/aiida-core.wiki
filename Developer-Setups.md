@@ -10,7 +10,9 @@ verdi -p test_sqla devel test [selection:db.orm.etc]
 
 Repeat the same for `aiida_python3` environment and if everything works then you are ready!
 
-*NOTE:* documentation depends on the current profile and can only compile using a django database.
+*NOTE 1:* documentation depends on the current profile and can only compile using a django database.
+
+*NOTE 2:* to run stuff you need to have rabbitqm [installed and running](https://aiida.readthedocs.io/projects/aiida-core/en/latest/install/prerequisites.html#mac-os-x-macports).
 
 ## Setups for Git
 
