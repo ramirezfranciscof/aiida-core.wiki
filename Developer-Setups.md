@@ -12,7 +12,7 @@ Repeat the same for `aiida_python3` environment and if everything works then you
 
 *NOTE 1:* documentation depends on the current profile and can only compile using a django database.
 
-*NOTE 2:* to run stuff you need to have rabbitqm [installed and running](https://aiida.readthedocs.io/projects/aiida-core/en/latest/install/prerequisites.html#mac-os-x-macports).
+*NOTE 2:* to run stuff you need to have rabbitqm [installed and running](https://aiida.readthedocs.io/projects/aiida-core/en/latest/install/prerequisites.html#mac-os-x-macports) and also [setup the computer](https://aiida-tutorials.readthedocs.io/en/latest/pages/2019_MARVEL_Psik_MaX/sections/calculations.html).
 
 ## Setups for Git
 
