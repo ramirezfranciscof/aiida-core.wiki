@@ -1,3 +1,6 @@
+## When creating a new plugin
+
+You need to first add it to a/the setup.json, then re-install and run `reentry scan` (on the correct env) and restart the daemon.
 
 ## Configuration file contains invalid JSON
 ```
