@@ -1,3 +1,10 @@
+## Getting the location of the current aiida program in the virtual env
+
+Load a verdi whell and do:
+
+import aiida; aiida.__file__
+
+
 ## When creating a new plugin
 
 You need to first add it to a/the setup.json, then re-install and run `reentry scan` (on the correct env) and restart the daemon.
