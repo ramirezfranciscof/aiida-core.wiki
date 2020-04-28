@@ -2,8 +2,9 @@
 
 Load a verdi whell and do:
 
-import aiida; aiida.__file__
+`import aiida; aiida.__file__`
 
+Also this might be relevant: https://docs.python-guide.org/dev/virtualenvs/
 
 ## When creating a new plugin
 
