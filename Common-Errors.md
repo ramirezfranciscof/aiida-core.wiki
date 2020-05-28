@@ -15,3 +15,11 @@ You need to first add it to a/the setup.json, then re-install and run `reentry s
 Critical: configuration file /home/framirez/.aiida/config.json contains invalid JSON
 ```
 **Problem and Solution:** There was a problem with the config.json, no idea how it got there, but to look for it we opened an ipython terminal (`$ ipython`), imported the json module (`In [1]: import json`) and tried opening the file (first `In [2]: handle = open('/home/framirez/.aiida/config.json', 'r')`, then `In [3]: json.load(handle)`). It mentioned the location of the error.
+
+## Problems with rabbitmq
+
+```
+pika.exceptions.ConnectionClosedByBroker: (541, 'INTERNAL_ERROR')
+```
+
+Check the status of rabbitmq using `verdi status`. If it has an unidentified problem, maybe try restarting the service (`sudo service rabbitmq-server restart` in ubuntu, `brew services restart rabbitmq` with brew on mac)
