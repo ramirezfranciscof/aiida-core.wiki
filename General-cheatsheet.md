@@ -22,6 +22,8 @@ git diff [commit_a]...[commit_b]
 
 ## Getting a file from a different commit
 
+You first load (checkout) the commit/branch where you want to work, and once there you load (checkout) just the single file you need from your source commit/branch.
+
 ```
 git checkout [commit_target]
 git checkout [commit_source] -- [file_name]
