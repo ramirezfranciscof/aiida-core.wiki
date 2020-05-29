@@ -19,3 +19,10 @@ git diff [commit_a]:[path/to/file_a] [commit_b]:[path/to/file_b]
 git diff [commit_a]...[commit_b]
 
 ```
+
+## Getting a file from a different commit
+
+```
+git checkout [commit_target]
+git checkout [commit_source] -- [file_name]
+```
