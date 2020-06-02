@@ -1,3 +1,7 @@
+## Getting info about process failing
+
+First of all try `submit` instead of `run`. Then, check the log of the daemon using `verdi process report [PK]`.
+
 ## Getting the location of the current aiida program in the virtual env
 
 Load a verdi whell and do:
