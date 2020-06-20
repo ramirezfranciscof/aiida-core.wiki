@@ -46,3 +46,47 @@ screen is a very comprehensive tool, and can do a lot more than what I've descri
 * CTRL+a , p to switch to the previous window in your screen session
 * if you log in from a bunch of different systems, you may have accidentally left yourself attached to an active screen session on a different computer. for that reason, I always resume with screen -d -r to ensure that if another shell is attached to my screen session, it will be detached before I resume it on my current system.
 
+## Running in background
+
+You can send an already running foreground job to background as explained below:
+
+* Press ‘CTRL+Z’ which will suspend the current foreground job.
+* Execute bg to make that command to execute in background.
+
+For example, if you’ve forgot to execute a job in a background, you don’t need to kill the current job and start a new background job. Instead, suspend the current job and put it in the background as shown below.
+
+```
+$ find / -ctime -1 > /tmp/changed-file-list.txt
+$ [CTRL-Z]
+[2]+  Stopped                 find / -ctime -1 > /tmp/changed-file-list.txt
+$ bg
+```
+
+You can list out the background jobs with the command jobs. Sample output of jobs command is
+
+```
+$ jobs
+[1]   Running                 bash download-file.sh &
+[2]-  Running                 evolution &
+[3]+  Done                    nautilus .
+```
+
+You can bring a background job to the foreground using fg command. When executed without arguments, it will take the most recent background job to the foreground.
+
+```
+# fg
+```
+
+If you have multiple background ground jobs, and would want to bring a certain job to the foreground, execute jobs command which will show the job id and command.
+
+In the following example, fg %1 will bring the job#1 (i.e download-file.sh) to the foreground.
+
+```
+$ jobs
+[1]   Running                 bash download-file.sh &
+[2]-  Running                 evolution &
+[3]+  Done                    nautilus .
+$ fg %1
+```
+
+If you want to kill a specific background job use, kill %job-number. For example, to kill the job 2 use `$ kill %2`.
