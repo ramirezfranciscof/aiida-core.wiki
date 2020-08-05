@@ -31,4 +31,4 @@ Check the status of rabbitmq using `verdi status`. If it has an unidentified pro
 
 ### Limit on number of open files
 
-If this happens try running `ulimit` to show the limit, and this can be changed running `ulimit -n 65535` (check [source](https://medium.com/@muhammadtriwibowo/set-permanently-ulimit-n-open-files-in-ubuntu-4d61064429a))
+If this happens try running `ulimit` to show the limit, and this can be changed running `ulimit -n 65535` (check [source](https://medium.com/@muhammadtriwibowo/set-permanently-ulimit-n-open-files-in-ubuntu-4d61064429a)).
