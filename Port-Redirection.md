@@ -1,5 +1,7 @@
 ## Local Port Forwarding
 
+**TLDR:** for theos use `ssh -L 5000:127.0.0.1:5000 theospc1` (theospc1 already configured in ssh).
+
 Local port forwarding allows you to forward a port on the local (ssh client) machine to a port on the remote (ssh server) machine, which is then forwarded to a port on the destination machine.
 
 In this type of forwarding the SSH client listens on a given port and tunnels any connection to that port to the specified port on the remote SSH server, which then connects to a port on the destination machine. The destination machine can be the remote SSH server or any other machine.
