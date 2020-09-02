@@ -1,3 +1,7 @@
+### Check that you have the right pip environment
+
+Re install your packages to make sure the environment is indeed correct (you can check versions with `pip freeze`).
+
 ### Run the re-entry scan
 
 ```
