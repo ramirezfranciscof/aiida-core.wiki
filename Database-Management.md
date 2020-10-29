@@ -19,7 +19,7 @@ $ psql -h localhost -d aiidadb -U aiida -W
 
 The following commands will (1) set the wrapped format for easier viewing of output (ignore the last `.` of the upper line and the first `.` of the lower line for text continuation w/o space, and there is a + for text continuation with space).
 
-````
+```
 username=# \pset format wrapped
 username=# \c
 username=# \l
@@ -34,7 +34,7 @@ username=# \dt
 username=# \ds
 username=# \d
 username=# SELECT * FROM db_dbuser;
-````
+```
 
 
 Here we show how to list all entries of a database. If it has many columns it might be better to toggle expanded display on for that.
