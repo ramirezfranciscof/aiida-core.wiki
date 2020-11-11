@@ -28,3 +28,34 @@ You first load (checkout) the commit/branch where you want to work, and once the
 git checkout [commit_target]
 git checkout [commit_source] -- [file_name]
 ```
+
+## Modifying history
+
+This allows you to go back to a previous commit but keep the working directory as it currently is in the up-to-date commit (useful to re-organize in commits a series of disorganizedly commited work):
+
+```
+git reset [TARGET_COMMIT_HASH]
+```
+
+So `git reset` without a `--hard` or `--soft` moves your `HEAD` to point to the specified commit, without changing any files.
+Then you can start adding the files you want to the new next commit, and if you only want to add PART of a file, you can:
+
+```
+git add --patch <filename>
+
+#OPTIONS:
+#    y stage this hunk for the next commit
+#    n do not stage this hunk for the next commit
+#    q quit; do not stage this hunk or any of the remaining hunks
+#    a stage this hunk and all later hunks in the file
+#    d do not stage this hunk or any of the later hunks in the file
+#    g select a hunk to go to
+#    / search for a hunk matching the given regex
+#    j leave this hunk undecided, see next undecided hunk
+#    J leave this hunk undecided, see next hunk
+#    k leave this hunk undecided, see previous undecided hunk
+#    K leave this hunk undecided, see previous hunk
+#    s split the current hunk into smaller hunks
+#    e manually edit the current hunk
+#    ? print hunk help
+```
