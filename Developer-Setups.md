@@ -66,26 +66,41 @@ git merge develop
 git rebase develop
 ```
 
-## Virtualenv Setups
+## Virtual Environments
 
-You should create two separate environments for testing each version of python.
-Then, for each one you should install aiida (with all desired packages) and then exit and setup the tab autocompletion.
+There are a couple of environment managers out there, but the most relevants to us seem to be [venv](https://docs.python.org/3/library/venv.html), [virtualenv](https://pypi.org/project/virtualenv/) and [virtualenvwrapper](https://pypi.org/project/virtualenvwrapper/).
+
+For use with the latest releases of python 3 it is recommended to use venv instead of virtualenv, and although virtualenvwrapper was designed to be used with virtualenv, it can also work with venv. This recommendation however seems to be only based in not needing the additional dependency on virtualenv, since venv is directly incorporated into python, but since we are anyways going to be using virtualenvwrapper then there is not much difference.
+
+To create a new environment using virtualenv:
 
 ```
-virtualenv --python python3 ~/.virtualenvs/aiida_python3
-virtualenv --python python2 ~/.virtualenvs/aiida_python2
-workon aiida_python3
-cd ~/aiida
-pip install -e .[dev_precommit,testing,docs]
-pre-commit install
-deactivate
-echo '' >> ~/.virtualenvs/aiida_python2/bin/activate
-echo 'eval "$(_VERDI_COMPLETE=source verdi)"' >> ~/.virtualenvs/aiida_python2/bin/activate
+virtualenv --python python3 ~/.virtualenvs/aiida_name
 ```
 
-If you need to delete an old environment, just delete the folder running:
+If you want to use venv instead, just run:
 
-`rm -rf .virtualenvs/env_name/`
+```
+python -m pip venv ~/.venvs/aiida_env
+```
+
+To make sure that virtualenvwrapper recognizes your environments, make sure that WORKON_HOME points at the correct directory:
+
+```
+# Python Environment Handling
+export WORKON_HOME=$HOME/.virtualenvs
+# export WORKON_HOME=$HOME/.venvs
+# Default name changed from virtualenv to highlight I am using python3 -m venv (aka pyvenv)
+export PROJECT_HOME=$HOME/dev
+source /usr/local/bin/virtualenvwrapper.sh 
+# symlinked to /Library/Frameworks/Python.framework/Versions/3.7/bin/virtualenvwrapper.sh
+```
+
+If you need to delete an old environment, just delete the corresponding folder:
+
+```
+rm -rf .virtualenvs/env_name/
+```
 
 ## Setups for squlachemy/django
 
