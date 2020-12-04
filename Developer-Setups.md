@@ -7,7 +7,7 @@ You must already have all the following parts installed:
 
 If you already have all of this set up, then you can create and configure your virtual environment like this:
 
-```
+```bash
 python -m pip venv ~/.virtualenvs/aiida_env
 workon aiida_env
 cd ~/aiida_repo
@@ -73,19 +73,21 @@ For use with the latest releases of python 3 it is recommended to use venv inste
 
 To create a new environment using virtualenv:
 
-```
+```bash
 virtualenv --python python3 ~/.virtualenvs/aiida_name
 ```
 
 If you want to use venv instead, just run:
 
-```
-python -m pip venv ~/.venvs/aiida_env
+```bash
+python -m pip venv ~/.virtualenvs/aiida_env
+# NOTE: some people will want to put the virtualenvs and venvs in different folders
+# python -m pip venv ~/.venvs/aiida_env
 ```
 
 To make sure that virtualenvwrapper recognizes your environments, make sure that WORKON_HOME points at the correct directory:
 
-```
+```bash
 # Python Environment Handling
 export WORKON_HOME=$HOME/.virtualenvs
 # export WORKON_HOME=$HOME/.venvs
