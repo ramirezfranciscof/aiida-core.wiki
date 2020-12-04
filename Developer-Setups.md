@@ -103,6 +103,11 @@ If you need to delete an old environment, just delete the corresponding folder:
 rm -rf .virtualenvs/env_name/
 ```
 
+Relevant resources:
+
+* A stackoverflow response of why venv is better [here](https://stackoverflow.com/a/47559925)
+* A stackoverflow thread on how to use virtualenvwrapper with venv [here](https://stackoverflow.com/questions/45826517/python-venv-and-virtualenvwrapper-combined)
+
 ## Setups for squlachemy/django
 
 First make sure you have an psql role/user (you can use the same for all your databases). Then you need to create databases for both django and sqlalchemy. These *need* to start with `test_xxx`. We show commands for the django database, these should be repeated for the sqlachemy one (the last command tests the database).
