@@ -1,5 +1,19 @@
-For this section it is assumed that you have already installed (`pip install`) virtualenv and virtualenvwrapper, as well as psql.
-Once you have gone through the procedures described below, then you can run the following set of commands in order to perform al tests before commiting your final work (to push for review in a `pull request`, for example).
+This first section contains the basic commands to start and install a new aiida environment for work.
+You must already have all the relevant setups in place (see below).
+If you have, all you need to do is:
+
+```
+python -m pip venv ~/.virtualenvs/aiida_env
+workon aiida_env
+cd ~/aiida_repo
+pip install -e .[rest,docs,tests,pre-commit]
+pre-commit install
+deactivate
+echo '' >> ~/.virtualenvs/aiida_env/bin/activate
+echo 'eval "$(_VERDI_COMPLETE=source verdi)"' >> ~/.virtualenvs/aiida_env/bin/activate
+```
+
+MOVE TO TESTING:
 
 ```
 workon aiida_python2
