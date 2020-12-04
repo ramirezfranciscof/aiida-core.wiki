@@ -69,7 +69,6 @@ git rebase develop
 ## Virtual Environments
 
 There are a couple of environment managers out there, but the most relevants to us seem to be [venv](https://docs.python.org/3/library/venv.html), [virtualenv](https://pypi.org/project/virtualenv/) and [virtualenvwrapper](https://pypi.org/project/virtualenvwrapper/).
-
 For use with the latest releases of python 3 it is recommended to use venv instead of virtualenv, and although virtualenvwrapper was designed to be used with virtualenv, it can also work with venv. This recommendation however seems to be only based in not needing the additional dependency on virtualenv, since venv is directly incorporated into python, but since we are anyways going to be using virtualenvwrapper then there is not much difference.
 
 To create a new environment using virtualenv:
