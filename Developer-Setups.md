@@ -1,6 +1,11 @@
-This first section contains the basic commands to start and install a new aiida environment for work.
-You must already have all the relevant setups in place (see below).
-If you have, all you need to do is:
+This first section contains the basic commands to set up a new aiida virtual environment for work (which should be the most common task).
+You must already have all the following parts installed:
+
+* Basics: PSQL, RabitMQ, git, and an adequate python and pip versions.
+* Extras: Virtual-Env and Virtual-Env-Wrapper.
+* AiiDA: A local AiiDA git repo.
+
+If you already have all of this set up, then you can create and configure your virtual environment like this:
 
 ```
 python -m pip venv ~/.virtualenvs/aiida_env
