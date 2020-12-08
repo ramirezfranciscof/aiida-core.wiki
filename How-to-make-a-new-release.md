@@ -60,7 +60,8 @@ If there is any other adaptation that needs to be done for the release, work can
 ### The release commit
 
 The final commit in the branch has to be the release commit.
-This commit contains the following updates:
+Most releases will only contain this commit as its only "new" commit.
+It has to contain the following updates:
 * **Changelog**: The `CHANGELOG.md` must be updated to contain the list of relevant changes in the new version.
 * **Authors**: The `AUTHORS.txt` must be updated with any changes in the EPFL team (first two sections), or any new contributor to the code (third section).
 * **Version**: The version number must be bumped up in the `setup.json` and the `aiida/__init__.py`.
