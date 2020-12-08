@@ -1,9 +1,9 @@
 This section explains the full procedure for performing all steps necessary to make a new release of AiiDA.
 This can be divided into the following three major steps:
 
-1. Preparing the branch
-2. Merging the changes
-3. Deploying the release
+1. [Preparing the branch](https://github.com/ramirezfranciscof/aiida-core/wiki/How-to-make-a-new-release#preparing-the-branch)
+2. [Merging the changes](https://github.com/ramirezfranciscof/aiida-core/wiki/How-to-make-a-new-release#merging-the-changes)
+3. [Deploying the release](https://github.com/ramirezfranciscof/aiida-core/wiki/How-to-make-a-new-release#deploying-the-release)
 
 AiiDA uses semantic versioning: i.e. version labels have the form `v<major>.<minor>.<patch>`.
 * Patch release: v1.3.1 to v1.3.2, only bug fixes
