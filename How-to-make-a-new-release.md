@@ -30,7 +30,7 @@ $ cd aiida-core
 $ git remote add fork https://github.com/<USERNAME>/aiida-core.git
 ```
 
-## Preparing the branch
+# Preparing the branch
 
 The first step to make a new release is creating a new branch.
 The most general way to do this is to start from the last release:
@@ -53,8 +53,8 @@ $ source ~/envs/release/bin/activate
 
 Note that we are creating the branch from develop, but this might be different depending on the case (for example, for patches).
 
-## Merging the changes
+# Merging the changes
 
 
-## Deploying the release
+# Deploying the release
 
