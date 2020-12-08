@@ -47,3 +47,9 @@ $ source ~/envs/release/bin/activate
 ```
 
 Note that we are creating the branch from develop, but this might be different depending on the case (for example, for patches).
+
+## Merging the changes
+
+
+## Deploying the release
+
