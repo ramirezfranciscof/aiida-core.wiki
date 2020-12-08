@@ -5,12 +5,15 @@ This can be divided into the following three major steps:
 2. [Merging the changes](https://github.com/ramirezfranciscof/aiida-core/wiki/How-to-make-a-new-release#merging-the-changes)
 3. [Deploying the release](https://github.com/ramirezfranciscof/aiida-core/wiki/How-to-make-a-new-release#deploying-the-release)
 
+### Versioning
+
+The first thing one needs to decide when making a release is the type of release to make.
 AiiDA uses semantic versioning: i.e. version labels have the form `v<major>.<minor>.<patch>`.
 * Patch release: v1.3.1 to v1.3.2, only bug fixes
 * Minor release: v1.3.1 to v1.4.0, bug fixes and new features that maintain backwards compatibility
 * Major release: v1.3.1 to v2.0.0, bug fixes and new features that break backwards compatibility
 
-In the following, we assume that the latest release was `v1.3.1`.
+In the following sections, we assume that the latest release was `v1.3.1`.
 Furthermore, we assume the following naming conventions for remotes:
 
 * `origin`: remote pointing to `aiidateam/aiida_core`
