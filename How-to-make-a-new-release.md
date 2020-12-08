@@ -33,14 +33,14 @@ $ git remote add fork https://github.com/<USERNAME>/aiida-core.git
 # Preparing the branch
 
 The first step to make a new release is creating a new branch.
-The most general way to do this is to start from the last release:
+The most general way to do this is to start from the last release and then apply over that all the changes that need to go in the new release
 
 ```bash
 $ git checkout tags/v1.3.1 -b release/1.3.2
 ```
 
-Now you need to incorporate the changes in develop that need to go in the new release.
-The easiest way to do so is by identifying the pull requests and getting their respective patches.
+The easiest way to now incorporate the desired changes is to do so is through the pull requests involved.
+Each PR in github also generates the corresponding patchfile with the changes involved.
 For example, this would be a couple of pull request URL + patch URL for pull request number 624:
 
 ```
@@ -48,12 +48,24 @@ https://github.com/aiidateam/aiida-core/pull/624
 https://patch-diff.githubusercontent.com/raw/aiidateam/aiida_core/pull/624.patch
 ```
 
-You can get this pull request patch and apply to the current state of the branch by piping the result of `curl` to `git am`.
-It is recommended that you do this in order (from older PRs to newer PRs) to minimize the chances of merge conflicts.
+You can get this patch and apply it to the current state of the branch by piping the result of `curl` to `git am`.
+You should do this in order (from older PRs to newer PRs) to minimize the chances of merge conflicts.
 
 ```bash
 curl https://patch-diff.githubusercontent.com/raw/aiidateam/aiida_core/pull/624.patch | git am
 ```
+
+If there is any other adaptation that needs to be done for the release, work can be done in this branch and commited directly to it until the release is ready.
+
+### The release commit
+
+The final commit in the branch has to be the release commit.
+This commit contains the following updates:
+* *Changelog*: The `CHANGELOG.md` must be updated to contain the list of relevant changes in the new version.
+* *Authors*: The `AUTHORS.txt` must be updated with any changes in the EPFL team (first two sections), or any new contributor to the code (third section).
+* *Version*: The version number must be bumped up in the `setup.json` and the `aiida/__init__.py`.
+* *Headers*: The headers of all files should be checked and updated.
+
 
 # Merging the changes
 
