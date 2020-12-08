@@ -61,7 +61,7 @@ If there is any other adaptation that needs to be done for the release, work can
 
 The final commit in the branch has to be the release commit.
 Most releases will only contain this commit as its only "new" commit.
-It has to contain the following updates:
+The message must just mention the release version (`Release \`v1.3.2\``) and it has to contain exclusively the following updates:
 * **Changelog**: The `CHANGELOG.md` must be updated to contain the list of relevant changes in the new version.
 * **Authors**: The `AUTHORS.txt` must be updated with any changes in the EPFL team (first two sections), or any new contributor to the code (third section).
 * **Version**: The version number must be bumped up in the `setup.json` and the `aiida/__init__.py`.
@@ -70,7 +70,9 @@ It has to contain the following updates:
 
 # Merging the changes
 
-The process of merging back the changes into the existing branches (`master` and `develop`) can seem to be over-complicated, but sadly some care is required to make sure commits are correctly identified and not unnecessarily applied twice.
+The process of merging back the changes into the existing branches (`master` and `develop`) can seem to be a it farfetched or over-complicated, but sadly some care is required to make sure commits are correctly identified and not unnecessarily applied twice.
+
+The first step is making a pull request from the release branch into `master`.
 
 # Deploying the release
 
