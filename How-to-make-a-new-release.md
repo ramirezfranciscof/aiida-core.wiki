@@ -70,6 +70,7 @@ It has to contain the following updates:
 
 # Merging the changes
 
+The process of merging back the changes into the existing branches (`master` and `develop`) can seem to be over-complicated, but sadly some care is required to make sure commits are correctly identified and not unnecessarily applied twice.
 
 # Deploying the release
 
