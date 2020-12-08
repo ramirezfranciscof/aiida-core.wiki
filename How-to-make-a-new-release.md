@@ -13,6 +13,8 @@ AiiDA uses semantic versioning: i.e. version labels have the form `v<major>.<min
 * Minor release: v1.3.1 to v1.4.0, bug fixes and new features that maintain backwards compatibility
 * Major release: v1.3.1 to v2.0.0, bug fixes and new features that break backwards compatibility
 
+### Conventions
+
 In the following sections, we assume that the latest release was `v1.3.1`.
 Furthermore, we assume the following naming conventions for remotes:
 
