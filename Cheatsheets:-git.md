@@ -59,3 +59,10 @@ git add --patch <filename>
 #    e manually edit the current hunk
 #    ? print hunk help
 ```
+
+
+## Check out PR
+
+```
+git fetch remote pull/<ID>/head:<local_branch_name>
+```
