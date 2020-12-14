@@ -1,1 +1,0 @@
-Here be my notes on how the internals work...TBD
