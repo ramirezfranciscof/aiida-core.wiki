@@ -66,3 +66,12 @@ git add --patch <filename>
 ```
 git fetch remote pull/<ID>/head:<local_branch_name>
 ```
+
+
+## Checking logs
+
+Just show tagged logs:
+
+```
+git log --no-walk --tags
+```
