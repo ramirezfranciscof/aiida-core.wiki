@@ -1,3 +1,8 @@
+## Plotting in the terminal with gnuplotlib
+
+Source: https://github.com/dkogan/gnuplotlib
+
+
 ## Pip config & tools
 
 (1) For getting information on which versions of software are being used (local, from PyPI, etc.)
