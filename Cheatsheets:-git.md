@@ -70,7 +70,7 @@ git fetch remote pull/<ID>/head:<local_branch_name>
 
 ## Checking logs
 
-Just show tagged logs:
+Just show tagged logs (The --no-walk prevents this from starting with tags and finding all their parent commits, and the parents' parents, and so on.):
 
 ```
 git log --no-walk --tags
