@@ -1,12 +1,7 @@
 Setting up your test environment
 ++++++++++++++++++++++++++++++++
 
-#. Install extra dependencies: ``pip install -e .[testing]``
-#. (optional) Set up a test profile (starting with ``test_``)  for faster testing:
-
-   * with quicksetup: ``verdi quicksetup test_profile_1``
-   * with setup: ``verdi setup --profile test_profile_1``
-   * Note: The **profile name**, the **database name**, and the **repository folder** need to start with ``test_`` . This is to avoid accidental data loss (tests modify the database).
+This section needs to go (part is no longer relevant, part should be in the dev setup)
 
 Running existing tests
 ++++++++++++++++++++++
@@ -40,8 +35,8 @@ Linux (Ubuntu)
 * ``ssh localhost`` should now work
 
 
-Testing philosophy
-++++++++++++++++++
+Testing philosophy (maybe this should be the first section?)
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 * Whenever you encounter a bug, add a (failing) test for it. Then fix the bug.
 * Whenever you modify or add a feature, write a test for it!
@@ -53,6 +48,14 @@ Testing philosophy
 
 Writing a new test
 ++++++++++++++++++
+
+THIS WHOLE SECTION REQUIRES UPDATING:
+
+* pytest general guidelines and location of fixtures
+* fixtures for the DB
+* fixtures for the daemon
+* fixtures for the cli
+* Legacy: No more ``unittest.TestCase`` or ``aiida.backends.testbase.AiidaTestCase`` classes
 
 There are three types of tests in AiiDA:
 
