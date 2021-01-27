@@ -9,7 +9,7 @@ For documentation of AiiDA internals and writing AiiDA **plugins**, see the [[Ai
 
 
 ## Contributor wiki - please read before making a pull request!
-* [[Setting up your development environment|Development environment]]
+* [[Development environment]]
 * [[Branch descriptions]]
 * [[Coding style]]
 * [[Writing tests]]
