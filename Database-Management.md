@@ -36,6 +36,19 @@ username=# \d
 username=# SELECT * FROM db_dbuser;
 ```
 
+If you want more information about a specific table, you can just run `username=# \d+ <TABLE_NAME>` (for example, all the columns of the table).
+
+Example query:
+
+```
+SELECT ctime, node_type, attributes
+FROM db_dbnode
+WHERE node_type like '%CalcFunctionNode%'
+ORDER BY ctime DESC
+LIMIT 10;
+```
+
+
 # Old Information
 
 Here we show how to list all entries of a database. If it has many columns it might be better to toggle expanded display on for that.
