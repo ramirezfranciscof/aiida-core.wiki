@@ -5,12 +5,14 @@ There are two major categories of changes:
 * **Data migrations:** these involves changes in specific data that is already stored as entries in the database (adding/removing keys in the attributes column that need to be set/removed for existing nodes).
 
 Sources django
+
 * https://docs.djangoproject.com/en/3.1/topics/migrations/
 * https://docs.djangoproject.com/en/3.1/ref/migration-operations/
 * https://docs.djangoproject.com/en/3.1/topics/db/managers/
 * https://docs.djangoproject.com/en/3.1/topics/db/queries/
 
 Sources SQLA
+
 * https://stackoverflow.com/questions/24612395/how-do-i-execute-inserts-and-updates-in-an-alembic-upgrade-script
 * https://stackoverflow.com/questions/11970555/modify-data-as-part-of-an-alembic-upgrade
 * https://docs.sqlalchemy.org/en/14/orm/query.html
