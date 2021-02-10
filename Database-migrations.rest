@@ -1,3 +1,8 @@
+Migrations in the database occurr when we need to change the way.
+There are two major categories of changes:
+
+* **Schema migration:** these involve changes in the structure of the database (adding/removing tables or columns, changing the type of data stored in a given column, etc).
+* **Data migrations:** these involves changes in specific data that is already stored as entries in the database (adding/removing keys in the attributes column that need to be set/removed for existing nodes).
 
 
 Django
