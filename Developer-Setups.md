@@ -8,7 +8,8 @@ You must already have all the following parts installed:
 If you already have all of this set up, then you can create and configure your virtual environment like this:
 
 ```bash
-python -m pip venv ~/.virtualenvs/aiida_env
+python -m pip venv ~/.virtualenvs/aiida_env # This is wrong? why does it have the pip?
+python -m venv ~/.virtualenvs/aiida_env
 workon aiida_env
 cd ~/aiida_repo
 pip install -e .[rest,docs,tests,pre-commit]
