@@ -6,3 +6,5 @@ https://quantum-mobile.readthedocs.io/en/latest/users/launch.html#docker-contain
 # To cleanse the container
 docker-compose down -v --rmi all --remove-orphans
 ```
+
+Source: https://vsupalov.com/cleaning-up-after-docker/
