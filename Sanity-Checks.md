@@ -21,3 +21,14 @@ The method `prepare_for_submission` is only called once the daemon picks it up, 
 ### Check the AiiDA FAQ
 
 https://aiida-core.readthedocs.io/en/latest/howto/faq.html
+
+### User permission
+
+Problem that comes out when trying to run some of the tests...
+
+```
+# in PSQL
+ALTER USER username CREATEDB;
+```
+
+[Source](https://dba.stackexchange.com/a/33291)
