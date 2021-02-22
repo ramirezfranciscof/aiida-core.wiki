@@ -36,13 +36,23 @@ ALTER USER username CREATEDB;
 
 ### Problem with bad entries
 
-> Reentry keeps a cache in .local/reentry
-> Or maybe .config/reentry
-> Maybe that contains the corrupt mapping. Simply delete them and then run reentry scan to recreate it. Maybe that works
-> All those folders are in your home folder that is
-- Sebs
+**USER**
+I just did `pip install -e . && reentry scan` in my aiida-common-workflows folder and beside installing the changes, it also updated the `aiida-quantumespresso` , `aiida-fleur`, and `aiida-pseudo`. However, it broke my installation and `reentry scan` raises exception:
 
-> I found out the source of issue. The following directory has been sitting in the distribution folder:
-> /home/pzp22/.local/software/anaconda3/envs/dev7/lib/python3.7/site-packages/~iida_pseudo-0.3.0.dist-info
-> I deleted it and I could run reentry scan and fix it. But how it has been created? I have no clue.
--Pezhman
+```
+(...)
+  File "/home/pzp22/.local/software/anaconda3/envs/dev7/lib/python3.7/site-packages/pkg_resources/_vendor/packaging/requirements.py", line 102, in __init__
+    requirement_string[e.loc : e.loc + 8], e.msg
+pkg_resources.extern.packaging.requirements.InvalidRequirement: Parse error at "'-iida-ps'": Expected W:(abcd...)
+```
+
+**DEV**
+Reentry keeps a cache in `~/.config/reentry` (some may be `~/.local/reentry`?), maybe that contains the corrupt mapping.
+Simply delete them and then run reentry scan to recreate it. Maybe that works
+
+**USER**
+I found out the source of issue. The following directory has been sitting in the distribution folder below. I deleted it and I could run reentry scan and fix it. But how it has been created? I have no clue...
+
+```
+/home/pzp22/.local/software/anaconda3/envs/dev7/lib/python3.7/site-packages/~iida_pseudo-0.3.0.dist-info
+```
