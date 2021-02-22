@@ -33,6 +33,12 @@ ALTER USER username CREATEDB;
 
 [Source](https://dba.stackexchange.com/a/33291)
 
+### Check Daemon interferences
+
+```bash
+$ ps aux | grep run_daemon
+$ ps aux | grep circus
+```
 
 ### Problem with bad entries
 
