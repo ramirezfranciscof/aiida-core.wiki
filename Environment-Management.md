@@ -5,6 +5,14 @@ https://quantum-mobile.readthedocs.io/en/latest/users/launch.html#docker-contain
 ```bash
 # To cleanse the container
 docker-compose down -v --rmi all --remove-orphans
+
+# To see al images
+docker image ls
+
+# List containers
+docker-compose ps
 ```
 
-Source: https://vsupalov.com/cleaning-up-after-docker/
+Sources:
+https://vsupalov.com/cleaning-up-after-docker/
+https://docs.docker.com/engine/reference/commandline/image_ls/
