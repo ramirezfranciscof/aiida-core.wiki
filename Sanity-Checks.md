@@ -47,7 +47,7 @@ framirez  9237  0.0  0.1 971256 92004 ?        Ssl  Feb19   0:02 /home/framirez/
 framirez  9296  0.0  0.0  14764  1012 pts/0    S+   14:45   0:00 grep --color=auto run_daemon
 framirez 16989  0.0  0.1 1713016 110316 ?      Ssl  09:51   0:05 /home/framirez/.virtualenvs/aiida-main/bin/python3.9 /home/framirez/.virtualenvs/aiida-main/bin/verdi -p charge_density devel run_daemon
 
-$ kill -9 4103 9237 16989
+$ kill -9 4103 9237
 ```
 
 ### Problem with bad entries
