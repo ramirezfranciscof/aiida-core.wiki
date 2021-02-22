@@ -32,3 +32,17 @@ ALTER USER username CREATEDB;
 ```
 
 [Source](https://dba.stackexchange.com/a/33291)
+
+
+### Problem with bad entries
+
+> Reentry keeps a cache in .local/reentry
+> Or maybe .config/reentry
+> Maybe that contains the corrupt mapping. Simply delete them and then run reentry scan to recreate it. Maybe that works
+> All those folders are in your home folder that is
+- Sebs
+
+> I found out the source of issue. The following directory has been sitting in the distribution folder:
+> /home/pzp22/.local/software/anaconda3/envs/dev7/lib/python3.7/site-packages/~iida_pseudo-0.3.0.dist-info
+> I deleted it and I could run reentry scan and fix it. But how it has been created? I have no clue.
+-Pezhman
