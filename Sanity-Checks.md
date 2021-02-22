@@ -36,8 +36,18 @@ ALTER USER username CREATEDB;
 ### Check Daemon interferences
 
 ```bash
-$ ps aux | grep run_daemon
 $ ps aux | grep circus
+framirez  9149  0.0  0.0  14764  1040 pts/0    S+   14:45   0:00 grep --color=auto circus
+framirez 30765  0.0  0.1 937664 85488 ?        Sl   12:17   0:07 /home/framirez/.virtualenvs/aiida-main/bin/python3.9 /home/framirez/.virtualenvs/aiida-main/bin/verdi -p charge_density daemon start-circus 1
+framirez 30770  1.2  0.0 244848 37116 ?        Ssl  12:17   1:54 /home/framirez/.virtualenvs/aiida-main/bin/python3.9 -c from circus import stats; stats.main() --endpoint ipc:///tmp/tmpmbok9wvn/circus.c.sock --pubsub ipc:///tmp/tmpmbok9wvncircus.p.sock --statspoint ipc:///tmp/tmpmbok9wvn/circus.s.sock --log-level INFO --log-output /home/framirez/.aiida/daemon/log/circus-charge_density.log
+
+$ ps aux | grep run_daemon
+framirez  4103  0.0  0.1 1677032 106564 ?      Ssl  Feb19   0:07 /home/framirez/.virtualenvs/aiida-prod/bin/python3.9 /home/framirez/.virtualenvs/aiida-prod/bin/verdi -p charge_density devel run_daemon
+framirez  9237  0.0  0.1 971256 92004 ?        Ssl  Feb19   0:02 /home/framirez/.virtualenvs/aiida-prod/bin/python3.9 /home/framirez/.virtualenvs/aiida-prod/bin/verdi -p charge_density devel run_daemon
+framirez  9296  0.0  0.0  14764  1012 pts/0    S+   14:45   0:00 grep --color=auto run_daemon
+framirez 16989  0.0  0.1 1713016 110316 ?      Ssl  09:51   0:05 /home/framirez/.virtualenvs/aiida-main/bin/python3.9 /home/framirez/.virtualenvs/aiida-main/bin/verdi -p charge_density devel run_daemon
+
+$ kill -9 4103 9237 16989
 ```
 
 ### Problem with bad entries
