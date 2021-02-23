@@ -72,3 +72,7 @@ I found out the source of issue. The following directory has been sitting in the
 ```
 /home/pzp22/.local/software/anaconda3/envs/dev7/lib/python3.7/site-packages/~iida_pseudo-0.3.0.dist-info
 ```
+
+### Check correct correspondence between DB - Profile - Repo
+
+Use `verdi profile list` and `verdi profile show` to make sure the right things are being associated...
