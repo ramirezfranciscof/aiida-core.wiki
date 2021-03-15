@@ -1,0 +1,1 @@
+CircleCI:builds the documentation. To check it online, you can click on the details of the github test, which will take you to the circleCI page of the test run. There you can select the artifacts tab and you have all the links (you will probably want to start with ``html/index.html``.
