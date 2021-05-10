@@ -1,6 +1,12 @@
 ```bash
 $ conda deactivate
 $ conda env remove -n ENV_NAME
+
+# Alternative
+$ conda remove --name myenv --all 
+
+# Check
+$ conda info --envs
 ```
 
 https://conda.io/projects/conda/en/latest/user-guide/getting-started.html
@@ -33,4 +39,18 @@ unset MY_KEY
 unset MY_FILE
 ```
 
+Export environment:
+```
+$ conda env export > environment.yml
 
+# Import
+$ conda env create -f environment.yml
+```
+
+Set during creation or in multiple steps:
+```
+conda create -n myenv scipy=0.15.0
+# EQUIVALENT
+conda create -n myenv python
+conda install -n myenv scipy=0.15.0
+```
