@@ -1,0 +1,6 @@
+```bash
+$ conda deactivate
+$ conda env remove -n ENV_NAME
+```
+
+https://conda.io/projects/conda/en/latest/user-guide/getting-started.html
