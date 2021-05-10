@@ -54,3 +54,12 @@ conda create -n myenv scipy=0.15.0
 conda create -n myenv python
 conda install -n myenv scipy=0.15.0
 ```
+
+Others...
+
+```
+conda create -n myenv python=3.4 scipy
+
+conda create -n myenv python=3.4
+conda install -n myenv scipy
+```
