@@ -4,3 +4,33 @@ $ conda env remove -n ENV_NAME
 ```
 
 https://conda.io/projects/conda/en/latest/user-guide/getting-started.html
+
+Where to set activation and deactivation env variables
+
+```
+cd $CONDA_PREFIX
+mkdir -p ./etc/conda/activate.d
+mkdir -p ./etc/conda/deactivate.d
+touch ./etc/conda/activate.d/env_vars.sh
+touch ./etc/conda/deactivate.d/env_vars.sh
+```
+
+How to set them in `./etc/conda/activate.d/env_vars.sh`:
+
+```
+#!/bin/sh
+
+export MY_KEY='secret-key-value'
+export MY_FILE=/path/to/my/file/
+```
+
+How to unset them in `./etc/conda/deactivate.d/env_vars.sh`:
+
+```
+#!/bin/sh
+
+unset MY_KEY
+unset MY_FILE
+```
+
+
