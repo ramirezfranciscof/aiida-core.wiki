@@ -1,3 +1,20 @@
+# PostgreSQL - General
+
+On Ubuntu\Debian, try the `pg_lsclusters` command to get info on the active postgres clusters and connections.
+
+If you can connect to the database with superuser access, then
+
+```
+SHOW data_directory;
+```
+
+You can also query for it
+
+```
+select setting from pg_settings where name = 'data_directory';
+```
+
+
 # PostgreSQL - Linux
 
 Update and install PostgreSQL 10.4
