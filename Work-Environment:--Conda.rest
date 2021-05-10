@@ -63,3 +63,5 @@ conda create -n myenv python=3.4 scipy
 conda create -n myenv python=3.4
 conda install -n myenv scipy
 ```
+
+https://docs.conda.io/projects/conda/en/4.6.1/user-guide/index.html
