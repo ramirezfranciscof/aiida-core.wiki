@@ -51,6 +51,8 @@ screen is a very comprehensive tool, and can do a lot more than what I've descri
 * CTRL+a , p to switch to the previous window in your screen session
 * if you log in from a bunch of different systems, you may have accidentally left yourself attached to an active screen session on a different computer. for that reason, I always resume with screen -d -r to ensure that if another shell is attached to my screen session, it will be detached before I resume it on my current system.
 
+It might be annoying to scroll, you need to do something special: use `CTRL+a`, `Escape` to enter copy mode: now you can move using the arrows. When you're done, hit `q` or `Escape` to get back to the end of the scroll buffer ([source](https://unix.stackexchange.com/a/40243)).
+
 ## Running in background
 
 You can send an already running foreground job to background as explained below:
