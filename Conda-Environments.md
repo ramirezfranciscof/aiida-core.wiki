@@ -1,3 +1,24 @@
+This installation route installs all necessary software – including the prerequisite services PostgreSQL and RabbitMQ – into a Conda environment.
+
+First we install the prerequisite services + AiiDA (core)
+
+``` bash
+$ conda create -n aiida -c conda-forge aiida-core aiida-core.services
+```
+``` bash
+$ conda activate aiida
+```
+``` bash
+(aiida) $ reentry scan
+```
+
+Then we need to initialize a database storage area on disk.
+
+``` bash
+(aiida) $ initdb -D mylocal_db
+```
+
+
 ## Deactivate base autoload
 
 It is possible that conda will set things up so that the default "base" environment is loaded upon logging into the computer. If you wish to disable that option, you can run [1]:
