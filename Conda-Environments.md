@@ -37,11 +37,31 @@ appdirs                   1.4.4                    pypi_0    pypi
 argon2-cffi               20.1.0                   pypi_0    pypi
 async-generator           1.10                     pypi_0    pypi
 attrs                     21.2.0                   pypi_0    pypi
-
+(...)
 ```
 
 You can just run `conda list` to show the ones in the currently loaded environment.
 
+## Install pip in environment
+
+``` bash
+$ conda install -n myenv pip
+```
+
+We recommend that you:
+
+* **Use pip only after conda:** Install as many requirements as possible with `conda` then use `pip`. Pip should be run with `--upgrade-strategy only-if-needed` (the default). Do not use pip with the `--user argument`, avoid all users installs
+
+* **Use conda environments for isolation:** Create a conda environment to isolate any changes pip makes. Environments take up little space thanks to hard links. Care should be taken to avoid running pip in the root environment.
+
+
+* **Recreate the environment if changes are needed:** Once pip has been used, conda will be unaware of the changes. To install additional conda packages, it is best to recreate the environment.
+
+* **Store conda and pip requirements in text files:** Package requirements can be passed to conda via the `--file` argument. Pip accepts a list of Python packages with `-r` or `--requirements`. Conda env will export or create environments based on a file with conda and pip requirements.
+
+
+
 ## Sources
 
 [1] https://stackoverflow.com/questions/54429210/how-do-i-prevent-conda-from-activating-the-base-environment-by-default
+[2] https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#viewing-a-list-of-your-environments
