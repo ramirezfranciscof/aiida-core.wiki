@@ -21,7 +21,26 @@ snowflakes            /home/username/miniconda/envs/snowflakes
 bunnies               /home/username/miniconda/envs/bunnies
 ```
 
+## List packages in environment
 
+``` bash
+$ conda list -n myenv
+
+# packages in environment at /home/framirez/miniconda3/envs/aiida-tutorial:
+#
+# Name                    Version                   Build  Channel
+_libgcc_mutex             0.1                        main  
+_openmp_mutex             4.5                       1_gnu  
+alabaster                 0.7.12                   pypi_0    pypi
+anyio                     3.2.0                    pypi_0    pypi
+appdirs                   1.4.4                    pypi_0    pypi
+argon2-cffi               20.1.0                   pypi_0    pypi
+async-generator           1.10                     pypi_0    pypi
+attrs                     21.2.0                   pypi_0    pypi
+
+```
+
+You can just run `conda list` to show the ones in the currently loaded environment.
 
 ## Sources
 
