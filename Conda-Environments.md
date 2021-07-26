@@ -26,7 +26,8 @@ bunnies               /home/username/miniconda/envs/bunnies
 
 ``` bash
 $ conda list -n myenv
-
+```
+```
 # packages in environment at /home/framirez/miniconda3/envs/aiida-tutorial:
 #
 # Name                    Version                   Build  Channel
