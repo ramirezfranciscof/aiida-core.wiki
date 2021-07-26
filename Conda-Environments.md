@@ -13,7 +13,8 @@ The first time you run it, it'll create a ./condarc in your home directory with 
 
 ``` bash
 $ conda env list
-conda environments:
+# conda environments:
+#
 myenv                 /home/username/miniconda/envs/myenv
 snowflakes            /home/username/miniconda/envs/snowflakes
 bunnies               /home/username/miniconda/envs/bunnies
