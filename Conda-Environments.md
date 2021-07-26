@@ -50,7 +50,7 @@ $ conda install -n myenv pip
 
 We recommend that you:
 
-* **Use pip only after conda:** Install as many requirements as possible with `conda` then use `pip`. Pip should be run with `--upgrade-strategy only-if-needed` (the default). Do not use pip with the `--user argument`, avoid all users installs
+* **Use pip only after conda:** Install as many requirements as possible with `conda` then use `pip`. Pip should be run with `--upgrade-strategy only-if-needed` (the default). Do not use pip with the `--user` argument, avoid all users installs
 
 * **Use conda environments for isolation:** Create a conda environment to isolate any changes pip makes. Environments take up little space thanks to hard links. Care should be taken to avoid running pip in the root environment.
 
