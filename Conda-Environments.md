@@ -9,6 +9,14 @@ conda config --set auto_activate_base false
 The first time you run it, it'll create a ./condarc in your home directory with that setting to override the default.
 
 
+## List environments
+
+``` bash
+$ conda env list
+```
+
+
+
 ## Sources
 
 [1] https://stackoverflow.com/questions/54429210/how-do-i-prevent-conda-from-activating-the-base-environment-by-default
