@@ -59,7 +59,11 @@ We recommend that you:
 
 * **Store conda and pip requirements in text files:** Package requirements can be passed to conda via the `--file` argument. Pip accepts a list of Python packages with `-r` or `--requirements`. Conda env will export or create environments based on a file with conda and pip requirements.
 
+## Removing environments
 
+``` bash
+$ conda env remove --name myenv
+```
 
 ## Sources
 
