@@ -36,6 +36,7 @@ Finally, start the AiiDA daemon(s) [example below starts 2 of them]:
 verdi daemon start 2
 ```
 
+### Test
 
 ## Deactivate base autoload
 
