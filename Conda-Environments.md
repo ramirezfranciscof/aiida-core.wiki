@@ -3,19 +3,19 @@ This installation route installs all necessary software – including the prereq
 First we install the prerequisite services + AiiDA (core)
 
 ``` bash
-$ conda create -n aiida -c conda-forge aiida-core aiida-core.services
+conda create -n aiida -c conda-forge aiida-core aiida-core.services
 ```
 ``` bash
-$ conda activate aiida
+conda activate aiida
 ```
 ``` bash
-(aiida) $ reentry scan
+reentry scan
 ```
 
 Then we need to initialize a database storage area on disk.
 
 ``` bash
-(aiida) $ initdb -D mylocal_db
+initdb -D mylocal_db
 ```
 
 
