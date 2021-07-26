@@ -1,3 +1,20 @@
+If you run `psql`, it will typically attempt to connect to a database with the same name as your user. You can run commands from "outside" like:
+
+```
+$ psql --list
+                                  List of databases
+   Name    |  Owner   | Encoding |   Collate   |    Ctype    |   Access privileges   
+-----------+----------+----------+-------------+-------------+-----------------------
+ postgres  | framirez | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
+ template0 | framirez | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/framirez          +
+           |          |          |             |             | framirez=CTc/framirez
+ template1 | framirez | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/framirez          +
+           |          |          |             |             | framirez=CTc/framirez
+(3 rows)
+
+```
+
+
 This section contains the commands and tools that are relevant for the handling of databases.
 
 ### Postgres: creating user and blank databases
