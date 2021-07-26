@@ -36,7 +36,17 @@ Finally, start the AiiDA daemon(s) [example below starts 2 of them]:
 verdi daemon start 2
 ```
 
-### Test
+### Shut-down services
+
+After finishing with your aiida session, particularly if switching between profiles, you may wish to power down the services:
+
+```
+verdi daemon stop
+```
+```
+pg_ctl stop
+```
+
 
 ## Deactivate base autoload
 
