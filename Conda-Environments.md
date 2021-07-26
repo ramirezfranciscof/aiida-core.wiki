@@ -61,7 +61,7 @@ We recommend that you:
 
 
 
-## Sources
+## Sources
 
 [1] https://stackoverflow.com/questions/54429210/how-do-i-prevent-conda-from-activating-the-base-environment-by-default
 [2] https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#viewing-a-list-of-your-environments
