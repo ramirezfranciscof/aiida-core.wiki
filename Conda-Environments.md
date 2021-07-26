@@ -18,6 +18,24 @@ Then we need to initialize a database storage area on disk.
 initdb -D mylocal_db
 ```
 
+This database cluster may contain a collection of databases (one per profile) that is managed by a single running server process. We start this process with:
+
+``` bash
+pg_ctl -D mylocal_db -l logfile start
+```
+
+Then, start the RabbitMQ server:
+
+```
+rabbitmq-server -detached
+```
+
+Finally, start the AiiDA daemon(s) [example below starts 2 of them]:
+
+```
+verdi daemon start 2
+```
+
 
 ## Deactivate base autoload
 
