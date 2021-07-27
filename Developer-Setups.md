@@ -13,6 +13,7 @@ python -m venv ~/.virtualenvs/aiida_env
 workon aiida_env
 cd ~/aiida_repo
 pip install -e .[rest,docs,tests,pre-commit]
+pip install -e .[rest,docs,notebook,pre-commit,tests] # NICER
 pre-commit install
 deactivate
 echo '' >> ~/.virtualenvs/aiida_env/bin/activate
