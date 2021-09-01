@@ -1,1 +1,0 @@
-1. If a process hangs and won't die with `ctrl+c`, you can hit `ctrl+z` to send it to the background and then you can run `kill -9 %%` to kill it.
