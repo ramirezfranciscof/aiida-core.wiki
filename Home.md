@@ -1,6 +1,5 @@
-These wiki will hold my own personal notations regarding the code.
-This home page contains general information about the code.
-Other individual pages will be added for each feature I work with and contain information specific to it.
+These wiki will hold my own personal notes regarding the usage of the AiiDA code, development, and associated information.
+
 
 ## AiiDA Mock Section
 
