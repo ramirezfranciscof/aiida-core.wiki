@@ -121,3 +121,73 @@ $ conda env remove --name myenv
 
 [1] https://stackoverflow.com/questions/54429210/how-do-i-prevent-conda-from-activating-the-base-environment-by-default
 [2] https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#viewing-a-list-of-your-environments
+
+# Older information
+
+```bash
+$ conda deactivate
+$ conda env remove -n ENV_NAME
+
+# Alternative
+$ conda remove --name myenv --all 
+
+# Check
+$ conda info --envs
+```
+
+https://conda.io/projects/conda/en/latest/user-guide/getting-started.html
+
+Where to set activation and deactivation env variables
+
+```
+cd $CONDA_PREFIX
+mkdir -p ./etc/conda/activate.d
+mkdir -p ./etc/conda/deactivate.d
+touch ./etc/conda/activate.d/env_vars.sh
+touch ./etc/conda/deactivate.d/env_vars.sh
+```
+
+How to set them in `./etc/conda/activate.d/env_vars.sh`:
+
+```
+#!/bin/sh
+
+export MY_KEY='secret-key-value'
+export MY_FILE=/path/to/my/file/
+```
+
+How to unset them in `./etc/conda/deactivate.d/env_vars.sh`:
+
+```
+#!/bin/sh
+
+unset MY_KEY
+unset MY_FILE
+```
+
+Export environment:
+```
+$ conda env export > environment.yml
+
+# Import
+$ conda env create -f environment.yml
+```
+
+Set during creation or in multiple steps:
+```
+conda create -n myenv scipy=0.15.0
+# EQUIVALENT
+conda create -n myenv python
+conda install -n myenv scipy=0.15.0
+```
+
+Others...
+
+```
+conda create -n myenv python=3.4 scipy
+
+conda create -n myenv python=3.4
+conda install -n myenv scipy
+```
+
+https://docs.conda.io/projects/conda/en/4.6.1/user-guide/index.html
