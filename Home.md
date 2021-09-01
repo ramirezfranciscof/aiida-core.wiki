@@ -1,4 +1,4 @@
-These wiki will hold my own personal notes regarding the usage of the AiiDA code, development, and associated information. Below there is a list of the pages and their content.
+These wiki will hold my own personal notes regarding the usage of the AiiDA code, development, and associated information. Below there is a list of the pages and their content. This information is complimentary to that found in the [official AiiDA github wiki](https://github.com/aiidateam/aiida-core/wiki) (or to that of the [documentation](https://aiida.readthedocs.io/projects/aiida-core/en/latest/) as well).
 
 
 ## AiiDA Mock Section
