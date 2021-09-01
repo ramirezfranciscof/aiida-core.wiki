@@ -1,4 +1,4 @@
-These wiki will hold my own personal notes regarding the usage of the AiiDA code, development, and associated information. Below there is a link to the most relevant sections.
+These wiki will hold my own personal notes regarding the usage of the AiiDA code, development, and associated information. Below there is a list of the pages and their content.
 
 
 ## AiiDA Mock Section
