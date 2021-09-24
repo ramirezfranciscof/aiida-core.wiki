@@ -1,7 +1,27 @@
+## Checking the space on disk
+
+The regular `df -h` command shows a lot of unnecessary files: the `/dev/loop*` and the `tmpfs`:
+
+ - In Unix-like operating systems, a loop device, vnd (vnode disk), or lofi (loop file interface) is a pseudo-device that makes a computer file accessible as a block device. Block special files or block devices provide buffered access to hardware devices, and provide some abstraction from their specifics. Read more [here](https://en.wikipedia.org/wiki/Loop_device).
+
+ - Tmpfs is a file system which keeps all of its files in virtual memory. Everything in tmpfs is temporary in the sense that no files will be created on your hard drive. If you unmount a tmpfs instance, everything stored therein is lost. The tmpfs puts everything into the kernel internal caches and grows and shrinks to accommodate the files it contains and is able to swap unneeded pages out to swap space. It has maximum size limits which can be adjusted on the fly via ‘mount -o remount …’. If you compare it to ramfs (which was the template to create tmpfs) you gain swapping and limit checking. Another similar thing is the RAM disk (/dev/ram*), which simulates a fixed size hard disk in physical RAM, where you have to create an ordinary filesystem on top. Ramdisks cannot swap and you do not have the possibility to resize them.
+
+```
+df -h -x squashfs -x tmpfs
+
+# Also this, but I don't know about devtmpfs
+df -h -x squashfs -x tmpfs -x devtmpfs
+
+# Convenient to add to bashrc:
+# alias mydf='df -h -x squashfs -x tmpfs -x devtmpfs'
+```
+
+Source: https://www.cyberciti.biz/faq/linux-check-disk-space-command/
+Source: https://clay-atlas.com/us/blog/2021/07/03/linux-en-hide-dev-loop-display/
+
 ## Plotting in the terminal with gnuplotlib
 
 Source: https://github.com/dkogan/gnuplotlib
-
 
 ## Pip config & tools
 
