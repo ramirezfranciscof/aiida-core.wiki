@@ -73,6 +73,18 @@ screen is a very comprehensive tool, and can do a lot more than what I've descri
 
 It might be annoying to scroll, you need to do something special: use `CTRL+a`, `Escape` to enter copy mode: now you can move using the arrows. When you're done, hit `q` or `Escape` to get back to the end of the scroll buffer ([source](https://unix.stackexchange.com/a/40243)).
 
+### Naming your screen sessions
+
+You can name a session when starting it with the `-S <name>` option. From within a running screen, you can change it by typing
+
+`Ctrl+A`,`:` followed by `sessionname <name>`.
+
+You can view running screen sessions with `screen -ls`, and connect to one by name with
+
+```
+screen -xS name
+```
+
 ## Running in background
 
 You can send an already running foreground job to background as explained below:
